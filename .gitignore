@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results/
+results_full/
+.DS_Store
+PROJECT_NOTES.md
+/docs
